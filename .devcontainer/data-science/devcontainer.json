@@ -1,0 +1,21 @@
+{
+  "name": "LabNow Data Science",
+  "image": "labnow/labnow-open-data-science:latest",
+  "overrideCommand": false,
+  "containerEnv": {},
+  "forwardPorts": [80],
+  "portsAttributes": {
+    "80": {
+      "label": "LabNow Server",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r"
+      ]
+    }
+  }
+}

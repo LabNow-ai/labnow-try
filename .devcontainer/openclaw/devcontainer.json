@@ -1,0 +1,19 @@
+{
+  "name": "LabNow Openclaw",
+  "image": "labnow/labnow-open-ignis:latest",
+  "overrideCommand": false,
+  "containerEnv": {},
+  "forwardPorts": [80],
+  "portsAttributes": {
+    "80": {
+      "label": "LabNow Server",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}
