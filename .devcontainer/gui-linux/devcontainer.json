@@ -1,0 +1,22 @@
+{
+  "name": "LabNow GUI Linux",
+  "image": "labnow/labnow-open-gui:latest",
+  "overrideCommand": false,
+  "containerEnv": {},
+  "securityOpt": [
+    "seccomp=unconfined"
+  ],
+  "forwardPorts": [80],
+  "portsAttributes": {
+    "80": {
+      "label": "LabNow Server",
+      "onAutoForward": "openBrowser",
+      "visibility": "private"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}
