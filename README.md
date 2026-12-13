@@ -1,14 +1,15 @@
 # LabNow Codespaces Environment Templates
 
-This repository provides five Dev Container configurations that users can select when creating a GitHub Codespace:
+This repository provides six Dev Container configurations that users can select when creating a GitHub Codespace:
 
 | LabNow environment | Dev Container configuration | Container image |
 | --- | --- | --- |
-| LabNow Data Science | `.devcontainer/data-science/devcontainer.json` | `labnow/labnow-open-data-science:latest` |
 | LabNow Developer Essential | `.devcontainer/developer/devcontainer.json` | `labnow/labnow-open-dev:latest` |
-| LabNow Hermes | `.devcontainer/hermes/devcontainer.json` | `labnow/labnow-open-hermes:latest` |
+| LabNow Data Science | `.devcontainer/data-science/devcontainer.json` | `labnow/labnow-open-data-science:latest` |
 | LabNow Obsidian | `.devcontainer/obsidian/devcontainer.json` | `labnow/labnow-open-ignis:latest` |
-| LabNow Openclaw | `.devcontainer/openclaw/devcontainer.json` | `labnow/labnow-open-ignis:latest` |
+| LabNow Hermes | `.devcontainer/hermes/devcontainer.json` | `labnow/labnow-open-hermes:latest` |
+| LabNow OpenClaw | `.devcontainer/openclaw/devcontainer.json` | `labnow/labnow-open-ignis:latest` |
+| LabNow GUI Linux | `.devcontainer/gui-linux/devcontainer.json` | `labnow/labnow-open-gui:latest` |
 
 Each configuration preserves the image's default command, forwards port `80` as **LabNow Server**, and sets the forwarded port visibility to private. The Data Science configuration also installs the `REditorSupport.r` VS Code extension. Obsidian and Openclaw currently use the same container image.
 
