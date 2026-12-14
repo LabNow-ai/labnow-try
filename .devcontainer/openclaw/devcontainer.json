@@ -1,6 +1,6 @@
 {
   "name": "LabNow Openclaw",
-  "image": "labnow/labnow-open-ignis:latest",
+  "image": "labnow/labnow-open-openclaw:latest",
   "overrideCommand": false,
   "containerEnv": {},
   "forwardPorts": [80],
